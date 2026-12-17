@@ -4,8 +4,8 @@ go 1.25.0
 
 require (
 	github.com/cloudwego/kitex v0.16.4
-	github.com/kouleen/common v0.0.110
-	github.com/kouleen/idl v0.0.89
+	github.com/kouleen/common v0.0.114
+	github.com/kouleen/idl v0.0.91
 )
 
 require (
