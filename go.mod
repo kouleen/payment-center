@@ -3,9 +3,11 @@ module github.com/kouleen/payment-center
 go 1.25.0
 
 require (
+	github.com/bwmarrin/snowflake v0.3.0
 	github.com/cloudwego/kitex v0.16.4
-	github.com/kouleen/common v0.0.114
-	github.com/kouleen/idl v0.0.92
+	github.com/kouleen/common v0.0.123
+	github.com/kouleen/idl v0.0.101
+	gorm.io/gorm v1.31.2
 )
 
 require (
@@ -65,5 +67,4 @@ require (
 	google.golang.org/protobuf v1.36.5 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	gorm.io/driver/mysql v1.6.0 // indirect
-	gorm.io/gorm v1.31.2 // indirect
 )
